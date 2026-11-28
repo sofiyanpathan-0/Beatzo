@@ -134,14 +134,11 @@ Beatzo is an independent third-party music application.
 - Users are responsible for ensuring that their usage complies with applicable copyright laws and third-party service terms.
 
 ---
-
-📄 License & Credits
-
 [📄 Licence GPL-3.0](https://github.com/sofiyanpathan-0/Beatzo/blob/main/LICENSE)
 ---
 
 <p align="center">
   **Made with ❤️ by Sofiyan Pathan**
 </p><p align="center">
-  🎵 Beatzo — Feel Every Beat.
+  🎵 Beatzo — .
 </p>
