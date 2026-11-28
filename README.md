@@ -4,10 +4,7 @@ Your Music. Your Vibe. Your Beat.
 
 <p align="center">
   <strong>A modern music streaming experience with beautiful aesthetics, smooth animations and a premium listening interface.</strong>
-</p><p align="center">
-  <img src="assets/beatzo-banner.png" alt="Beatzo Banner" width="100%">
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android" />
+<img width="615" height="664" alt="1795777987063" src="https://github.com/user-attachments/assets/435824e3-afed-4763-b503-2fe9b13f3ebd" />src="https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android" />
   <img src="https://img.shields.io/badge/Framework-Flutter-blue?style=for-the-badge&logo=flutter" />
   <img src="https://img.shields.io/badge/Version-1.1-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Testing-yellow?style=for-the-badge" />
