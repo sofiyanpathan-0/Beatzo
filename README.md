@@ -4,7 +4,10 @@ Your Music. Your Vibe. Your Beat.
 
 <p align="center">
   <strong>A modern music streaming experience with beautiful aesthetics, smooth animations and a premium listening interface.</strong>
-                                                      />src="https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android" />
+</p><p align="center">
+  <img src="assets/beatzo-banner.png" alt="Beatzo Banner" width="100%">
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android" />
   <img src="https://img.shields.io/badge/Framework-Flutter-blue?style=for-the-badge&logo=flutter" />
   <img src="https://img.shields.io/badge/Version-1.1-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Testing-yellow?style=for-the-badge" />
@@ -72,7 +75,7 @@ Feature availability may vary depending on the current app release.
 
 Get the latest version of Beatzo for Android.
 
-Latest Version: 1.1
+Latest Version: 1.2
 
 - Platform: Android
 - Format: APK
@@ -138,13 +141,13 @@ Beatzo is an independent third-party music application.
 ---
 
 📄 License & Credits
-[📄 View License](https://github.com/sofiyanpathan-0/Beatzo/blob/main/LICENSE)
 
+License and third-party attribution details should be maintained according to the original project's license and applicable redistribution requirements.
 
 ---
 
 <p align="center">
   **Made with ❤️ by Sofiyan Pathan**
 </p><p align="center">
-  🎵 Beatzo — 
+  🎵 Beatzo — Feel Every Beat.
 </p>
