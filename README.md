@@ -75,7 +75,7 @@ Feature availability may vary depending on the current app release.
 
 Get the latest version of Beatzo for Android.
 
-Latest Version: 1.2
+Latest Version: 1.1
 
 - Platform: Android
 - Format: APK
@@ -149,5 +149,5 @@ License and third-party attribution details should be maintained according to th
 <p align="center">
   **Made with ❤️ by Sofiyan Pathan**
 </p><p align="center">
-  🎵 Beatzo
-</p> 
+  🎵 Beatzo — 
+</p>
