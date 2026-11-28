@@ -137,8 +137,7 @@ Beatzo is an independent third-party music application.
 
 📄 License & Credits
 
-License and third-party attribution details should be maintained according to the original project's license and applicable redistribution requirements.
-
+[📄 Licence GPL-3.0](https://github.com/sofiyanpathan-0/Beatzo/blob/main/LICENSE)
 ---
 
 <p align="center">
