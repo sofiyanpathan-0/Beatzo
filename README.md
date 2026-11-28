@@ -149,5 +149,5 @@ License and third-party attribution details should be maintained according to th
 <p align="center">
   **Made with ❤️ by Sofiyan Pathan**
 </p><p align="center">
-  🎵 Beatzo — Feel Every Beat.
+  🎵 Beatzo
 </p> 
