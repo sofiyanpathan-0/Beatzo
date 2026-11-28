@@ -4,7 +4,11 @@ Your Music. Your Vibe. Your Beat.
 
 <p align="center">
   <strong>A modern music streaming experience with beautiful aesthetics, smooth animations and a premium listening interface.</strong>
- src="https://img.shields.io/badge/Framework-Flutter-blue?style=for-the-badge&logo=flutter" />
+</p><p align="center">
+  <img src="assets/beatzo-banner.png" alt="Beatzo Banner" width="100%">
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android" />
+  <img src="https://img.shields.io/badge/Framework-Flutter-blue?style=for-the-badge&logo=flutter" />
   <img src="https://img.shields.io/badge/Version-1.1-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Testing-yellow?style=for-the-badge" />
 </p>---
@@ -139,6 +143,7 @@ Beatzo is an independent third-party music application.
 📄 License & Credits
 
 [📄 View License](https://github.com/sofiyanpathan-0/Beatzo/blob/main/LICENSE)
+
 
 ---
 
