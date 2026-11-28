@@ -4,10 +4,7 @@ Your Music. Your Vibe. Your Beat.
 
 <p align="center">
   <strong>A modern music streaming experience with beautiful aesthetics, smooth animations and a premium listening interface.</strong>
-<img width="315" height="364" alt="1795777987063"
-  
-/>src="https://github.com/user-attachments/assets/435824e3-afed-4763-b503-2fe9b13f3ebd" />
-  />src="https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android" />
+<img width="615" height="664" alt="1795777987063" src="https://github.com/user-attachments/assets/435824e3-afed-4763-b503-2fe9b13f3ebd"                                                      />src="https://img.shields.io/badge/Platform-Android-brightgreen?style=for-the-badge&logo=android" />
   <img src="https://img.shields.io/badge/Framework-Flutter-blue?style=for-the-badge&logo=flutter" />
   <img src="https://img.shields.io/badge/Version-1.1-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Status-Testing-yellow?style=for-the-badge" />
@@ -62,7 +59,14 @@ Feature availability may vary depending on the current app release.
 ---
 
 📸 Screenshots
-<img width="1436" height="724" alt="beatzo" src="https://github.com/user-attachments/assets/4bf88d2b-bc34-4ec5-b3a2-4a4a11e4b2d9" />
+
+<p align="center">
+  <img src="screenshots/home.png" width="30%" />
+  <img src="screenshots/search.png" width="30%" />
+  <img src="screenshots/player.png" width="30%" />
+</p><p align="center">
+  <em>More screenshots coming soon.</em>
+</p>---
 
 📥 Download
 
@@ -135,7 +139,6 @@ Beatzo is an independent third-party music application.
 
 📄 License & Credits
 
-[📄 View License](https://github.com/sofiyanpathan-0/Beatzo/blob/main/LICENSE)
 
 
 ---
