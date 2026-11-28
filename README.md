@@ -63,10 +63,6 @@ Feature availability may vary depending on the current app release.
 
 📸 Screenshots
 
-<p align="center">
-  <img src="beatzo-screenshots.png" alt="Beatzo App Screenshots" width="100%">
-</p>
-
 
 📥 Download
 
