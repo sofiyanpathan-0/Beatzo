@@ -62,7 +62,7 @@ Feature availability may vary depending on the current app release.
 ---
 
 📸 Screenshots
-
+<img width="1436" height="724" alt="beatzo" src="https://github.com/user-attachments/assets/4bf88d2b-bc34-4ec5-b3a2-4a4a11e4b2d9" />
 
 📥 Download
 
