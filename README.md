@@ -2,7 +2,7 @@
 
 Your Music. Your Vibe. Your Beat.
 
-<img width="3264" height="3264" alt="20261205_223517" src="https://github.com/user-attachments/assets/0c96f52e-dc47-4541-9381-8d4833dcf6a5" />
+<img width="3264" height="3264" alt="20261206_000723" src="https://github.com/user-attachments/assets/01aaa6dc-9787-4139-bf67-5f05ac1c069d" />
 
 <p align="center">
   <strong>A modern music streaming experience with beautiful aesthetics, smooth animations and a premium listening interface.</strong>
