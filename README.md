@@ -144,3 +144,16 @@ Beatzo is an independent third-party music application.
 </p><p align="center">
   🎵 Beatzo — .
 </p>
+
+<div align="center">
+
+<img src="assets/beatzo-logo.png" width="180" alt="Beatzo Logo">
+
+# Beatzo
+
+**Music that moves you.**
+
+A Premium Music Experience.
+
+</div>
+
