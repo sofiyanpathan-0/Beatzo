@@ -36,9 +36,6 @@ The screenshots below are from the app and show its current visual experience.
 
 ## 📸 Screenshots
 
-
-## 📸 Screenshots
-
 <table>
   <tr>
     <td align="center">
