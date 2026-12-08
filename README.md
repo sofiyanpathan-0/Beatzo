@@ -36,16 +36,37 @@ The screenshots below are from the app and show its current visual experience.
 
 ## 📸 Screenshots
 
+
+## 📸 Screenshots
+
 <table>
   <tr>
-    <td align="center"><b>Home</b><br><img src="Screenshots/home.webp" width="220" alt="Beatzo Home screen"></td>
-    <td align="center"><b>Explore</b><br><img src="Screenshots/explore.webp" width="220" alt="Beatzo Explore screen"></td>
-    <td align="center"><b>Library</b><br><img src="Screenshots/library.webp" width="220" alt="Beatzo Library screen"></td>
+    <td align="center">
+      <b>Home</b><br>
+      <img src="./home.webp" width="200" alt="Beatzo Home">
+    </td>
+    <td align="center">
+      <b>Explore</b><br>
+      <img src="./explore.webp" width="200" alt="Beatzo Explore">
+    </td>
+    <td align="center">
+      <b>Library</b><br>
+      <img src="./library.webp" width="200" alt="Beatzo Library">
+    </td>
   </tr>
   <tr>
-    <td align="center"><b>Search</b><br><img src="Screenshots/search.webp" width="220" alt="Beatzo Search screen"></td>
-    <td align="center"><b>Now Playing</b><br><img src="Screenshots/player.webp" width="220" alt="Beatzo Now Playing screen"></td>
-    <td align="center"><b>Lyrics</b><br><img src="Screenshots/lyrics.webp" width="220" alt="Beatzo Lyrics screen"></td>
+    <td align="center">
+      <b>Search</b><br>
+      <img src="./search.webp" width="200" alt="Beatzo Search">
+    </td>
+    <td align="center">
+      <b>Now Playing</b><br>
+      <img src="./player.webp" width="200" alt="Beatzo Player">
+    </td>
+    <td align="center">
+      <b>Lyrics</b><br>
+      <img src="./lyrics.webp" width="200" alt="Beatzo Lyrics">
+    </td>
   </tr>
 </table>
 
