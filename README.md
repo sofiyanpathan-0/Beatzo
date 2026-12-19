@@ -1,196 +1,138 @@
-<div align="center"><img src="Logo.png" alt="Beatzo Logo" width="150" />Beatzo
+<div align="center">
 
-Aesthetic Liquid Glass Music Player for Android
+# 🎵 Beatzo
 
-Music that moves you. No ads. No limits.
+### Your Music. Your Experience.
 
-""Latest Release" (https://img.shields.io/github/v/release/sofiyanpathan-0/Beatzo?style=for-the-badge&labelColor=111827)" (https://github.com/sofiyanpathan-0/Beatzo/releases)
-""Downloads" (https://img.shields.io/github/downloads/sofiyanpathan-0/Beatzo/total?style=for-the-badge&labelColor=111827)" (https://github.com/sofiyanpathan-0/Beatzo/releases)
-""License" (https://img.shields.io/github/license/sofiyanpathan-0/Beatzo?style=for-the-badge&labelColor=111827)" (LICENSE)
+A modern Android music app with an immersive interface, music discovery, a personal library, playback controls, and lyrics.
 
-"Download" (#-download) · "Features" (#-features) · "Screenshots" (#-screenshots) · "Updates" (#-updates) · "Support" (#-support)
+<p>
+  <a href="https://github.com/sofiyanpathan-0/Beatzo/releases">
+    <img src="https://img.shields.io/github/v/release/sofiyanpathan-0/Beatzo?style=for-the-badge&label=Latest%20Release" alt="Latest release">
+  </a>
+  <a href="https://github.com/sofiyanpathan-0/Beatzo/stargazers">
+    <img src="https://img.shields.io/github/stars/sofiyanpathan-0/Beatzo?style=for-the-badge" alt="GitHub stars">
+  </a>
+  <a href="https://github.com/sofiyanpathan-0/Beatzo/issues">
+    <img src="https://img.shields.io/github/issues/sofiyanpathan-0/Beatzo?style=for-the-badge" alt="GitHub issues">
+  </a>
+</p>
 
-</div>---
+<p>
+  <a href="https://github.com/sofiyanpathan-0/Beatzo/releases">Download Beatzo</a>
+  ·
+  <a href="https://github.com/sofiyanpathan-0/Beatzo/issues">Report an issue</a>
+</p>
 
-🎵 About Beatzo
-
-Beatzo is a modern Android music player designed to deliver an immersive music-listening experience with a beautiful Liquid Glass interface, powerful audio customization, and personalized music features.
-
-Enjoy your music with a clean interface, smooth animations, customizable controls, and a premium listening experience.
-
-✨ Features
-
-🎧 Music & Playback
-
-- Search and discover music.
-- Browse artists and songs.
-- Local music library support.
-- Smooth music playback experience.
-- Custom music player interface.
-- Lyrics support where available.
-
-🎛️ Beatzo Remix
-
-Customize your listening experience with audio effects:
-
-- 8D Audio
-- Echo
-- Reverb
-- Lo-Fi
-- Bass Boost
-- Treble Boost
-- Nightcore
-- Slowed + Reverb
-- Tempo Control
-- Pitch Control
-- Stereo Width
-- Vocal Boost
-
-💎 Liquid Glass UI
-
-- Premium Liquid Glass interface.
-- Translucent glass navigation bar.
-- Frosted glass and blur effects.
-- Smooth animations and transitions.
-- Light and Dark themes.
-- Customizable navigation bar.
-- Beautiful album artwork presentation.
-
-🌌 Ambient Experience
-
-- Immersive landscape visualizer.
-- Animated music artwork.
-- Lyrics visualization where supported.
-- Customizable visual experience.
-
-📊 Beatzo Wrapped
-
-- Personal listening statistics.
-- Top songs and artists.
-- Listening history insights.
-- Music personality and listening summaries.
-- Shareable listening statistics.
-
-⚙️ Customization
-
-- Personalized themes.
-- Player appearance customization.
-- Navigation icon customization.
-- Liquid Glass animations.
-- Custom listening experience.
-
-Feature availability may vary depending on the app version and supported music sources.
+</div>
 
 ---
 
-📸 Screenshots
+## ✨ About Beatzo
 
-<div align="center"><!-- Add your actual app screenshots here -->Home Screen| Music Player
-Add Screenshot| Add Screenshot
+Beatzo is an Android music application created by **Sofiyan Pathan**. It brings music discovery, browsing, playback, a personal library, and lyrics together in a clean, modern interface.
 
-Beatzo Remix| Library
-Add Screenshot| Add Screenshot
+The screenshots below are from the app and show its current visual experience.
 
-</div>---
+## 📸 Screenshots
 
-📥 Download
+<table>
+  <tr>
+    <td align="center">
+      <b>Home</b><br>
+      <img src="./home.webp" width="200" alt="Beatzo Home">
+    </td>
+    <td align="center">
+      <b>Explore</b><br>
+      <img src="./explore.webp" width="200" alt="Beatzo Explore">
+    </td>
+    <td align="center">
+      <b>Library</b><br>
+      <img src="./library.webp" width="200" alt="Beatzo Library">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <b>Search</b><br>
+      <img src="./search.webp" width="200" alt="Beatzo Search">
+    </td>
+    <td align="center">
+      <b>Now Playing</b><br>
+      <img src="./player.webp" width="200" alt="Beatzo Player">
+    </td>
+    <td align="center">
+      <b>Lyrics</b><br>
+      <img src="./lyrics.webp" width="200" alt="Beatzo Lyrics">
+    </td>
+  </tr>
+</table>
 
-Download the latest Beatzo Android APK from the official GitHub Releases page.
+## 🎧 What you can explore
 
-<div align="center">"⬇️ DOWNLOAD BEATZO" (https://github.com/sofiyanpathan-0/Beatzo/releases)
+- **Home** — music collections and recommendations.
+- **Explore** — browse music by moods and categories.
+- **Library** — access Beatzo Wrapped, liked songs, downloads, and local music.
+- **Search** — search for artists, songs, lyrics, and more.
+- **Now Playing** — playback controls, track information, and audio controls.
+- **Lyrics** — a dedicated lyrics view while listening.
 
-Latest Version: Check GitHub Releases
+> Feature availability and behaviour may vary by app version and supported music source.
 
-</div>Installation Instructions
+## 📥 Download
 
-1. Open the GitHub Releases page.
-2. Download the latest Beatzo APK.
-3. Open the downloaded APK on your Android device.
-4. Allow installation from unknown apps if Android asks.
-5. Install and enjoy Beatzo!
+Get the latest available Android APK from the [Beatzo Releases](https://github.com/sofiyanpathan-0/Beatzo/releases) page.
 
----
+1. Open the Releases page.
+2. Download the APK asset for the release.
+3. Install it on your Android device. If Android asks, allow installation from that source.
 
-🔄 Updates
+Install updates from the official repository. To update an existing installation without losing app data, the release must use the same application ID and compatible signing key.
 
-Beatzo updates and new versions are published through GitHub Releases.
+## 🔄 Changelog
 
-- Bug fixes and improvements.
-- New features.
-- UI and animation improvements.
-- Audio enhancements.
+See the [Releases](https://github.com/sofiyanpathan-0/Beatzo/releases) page for version history, changes, and available downloads.
 
-Visit "GitHub Releases" (https://github.com/sofiyanpathan-0/Beatzo/releases) to check the latest version and changelog.
+## 🐛 Issues & feedback
 
----
+Found a bug or have an idea? Please [open an issue](https://github.com/sofiyanpathan-0/Beatzo/issues) and include:
+- Your Beatzo version
+- Your Android version and device model
+- Steps to reproduce the issue
+- Screenshots or a screen recording, if useful
 
-🐛 Report Bugs & Suggestions
+## ☕ Support Beatzo
 
-Found a bug or have an idea for Beatzo?
+If you find the project useful, you can support its continued development:
 
-You can report bugs and suggest new features through GitHub Issues.
+<p align="center">
+  <a href="https://buymeacoffee.com/sofiyanpatw">
+    <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="55" alt="Buy Me a Coffee">
+  </a>
+</p>
 
-"Report an Issue →" (https://github.com/sofiyanpathan-0/Beatzo/issues/new)
+You can also support the project by starring the repository ⭐ and sharing it with others.
 
-Please include:
+## 👨‍💻 Developer
 
-- App version.
-- Device model.
-- Android version.
-- Description of the problem.
-- Screenshots or screen recordings, if available.
+**Sofiyan Pathan**  
+Independent developer · Creator of Beatzo
 
----
+[GitHub Profile](https://github.com/sofiyanpathan-0)
 
-🤝 Contributing
+## 📄 License
 
-Contributions are welcome!
+See the [`LICENSE`](LICENSE) file in this repository for licensing terms.
 
-If you want to improve Beatzo, fix bugs, or suggest new features, feel free to contribute through GitHub.
+## ⚖️ Disclaimer
 
-1. Fork this repository.
-2. Create a new branch.
-3. Make your changes.
-4. Submit a Pull Request.
-
----
-
-💙 Support Beatzo
-
-Enjoying Beatzo? You can support the development and future improvements.
-
-UPI ID: "sofiyanpathan@kotakbank"
-
-Your support is appreciated!
-
----
-
-⚠️ Disclaimer
-
-Beatzo is an independent third-party music player project.
-
-Beatzo is not affiliated with, endorsed by, or sponsored by Google, YouTube, Spotify, or any other third-party music service.
-
-Third-party services and their availability are subject to their respective terms and policies.
-
-Beatzo does not claim ownership of third-party content, trademarks, or logos.
-
-Users are responsible for complying with applicable laws and third-party service terms.
-
----
-
-📄 License
-
-Beatzo is licensed under the GNU General Public License v3.0 (GPL-3.0).
-
-See the "LICENSE" (LICENSE) file for complete details.
+Beatzo is an independent third-party application and is not affiliated with, endorsed by, or officially connected to YouTube, Google, Spotify, or any other third-party service. Third-party names, trademarks, and content belong to their respective owners. Users are responsible for complying with applicable laws and third-party service terms.
 
 ---
 
-<div align="center">Made with ❤️ by Sofiyan Pathan
+<div align="center">
 
-"GitHub Repository" (https://github.com/sofiyanpathan-0/Beatzo)
+**Made with ❤️ by Sofiyan Pathan**
 
-If you like Beatzo, don't forget to ⭐ Star this repository!
+*Beatzo — Feel Every Beat.*
 
 </div>
