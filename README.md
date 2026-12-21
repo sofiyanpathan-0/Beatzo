@@ -128,7 +128,7 @@ GitHub: https://github.com/sofiyanpathan-0
 
 Beatzo is distributed under the GNU General Public License v3.0.
 
-See "LICENSE" (LICENSE) for details.
+See "LICENSE"[📄 Licence GPL-3.0](https://github.com/sofiyanpathan-0/Beatzo/blob/main/LICENSE)
 
 ⚖️ Disclaimer
 
